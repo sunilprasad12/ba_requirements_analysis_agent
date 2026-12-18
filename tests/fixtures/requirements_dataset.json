@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": "REQ-001",
+    "requirement": "The system shall allow registered customers to update the mobile phone number stored in their profile.",
+    "expected_classification": "functional",
+    "expected_issue_categories": [],
+    "rationale": "A clear system capability describing a user action."
+  },
+  {
+    "id": "REQ-002",
+    "requirement": "The system shall allow customers to cancel an order while its status is Pending.",
+    "expected_classification": "functional",
+    "expected_issue_categories": [],
+    "rationale": "A specific system capability with a defined cancellation condition."
+  },
+  {
+    "id": "REQ-003",
+    "requirement": "The system shall return search results within 2 seconds for at least 95% of requests when up to 500 users are active simultaneously.",
+    "expected_classification": "non_functional",
+    "expected_issue_categories": [],
+    "rationale": "A measurable performance requirement."
+  },
+  {
+    "id": "REQ-004",
+    "requirement": "The system shall encrypt all customer personal data stored in the database using AES-256 encryption.",
+    "expected_classification": "non_functional",
+    "expected_issue_categories": [],
+    "rationale": "A security and data protection constraint."
+  },
+  {
+    "id": "REQ-005",
+    "requirement": "All customer-facing application pages shall support keyboard-only navigation.",
+    "expected_classification": "non_functional",
+    "expected_issue_categories": [],
+    "rationale": "An accessibility and usability quality requirement."
+  },
+  {
+    "id": "REQ-006",
+    "requirement": "The system shall allow customers to download monthly account statements as PDF, and 95% of downloads shall complete within 5 seconds.",
+    "expected_classification": "mixed",
+    "expected_issue_categories": [],
+    "rationale": "Combines a functional capability with a measurable performance requirement."
+  },
+  {
+    "id": "REQ-007",
+    "requirement": "The dashboard shall load quickly.",
+    "expected_classification": "non_functional",
+    "expected_issue_categories": [
+      "ambiguity",
+      "not_testable"
+    ],
+    "rationale": "The performance expectation is vague and has no measurable threshold."
+  },
+  {
+    "id": "REQ-008",
+    "requirement": "The system shall allow managers to approve requests promptly.",
+    "expected_classification": "functional",
+    "expected_issue_categories": [
+      "ambiguity",
+      "not_testable"
+    ],
+    "rationale": "The approval capability is clear, but promptly is not measurable."
+  },
+  {
+    "id": "REQ-009",
+    "requirement": "The system shall allow an administrator to create, edit, and deactivate user accounts.",
+    "expected_classification": "functional",
+    "expected_issue_categories": [
+      "non_atomic"
+    ],
+    "rationale": "Combines three independently verifiable operations into one requirement."
+  },
+  {
+    "id": "REQ-010",
+    "requirement": "The system shall send a notification when an order status changes.",
+    "expected_classification": "functional",
+    "expected_issue_categories": [
+      "missing_information"
+    ],
+    "rationale": "The notification capability is clear, but notification channel and relevant status changes need clarification."
+  }
+]
