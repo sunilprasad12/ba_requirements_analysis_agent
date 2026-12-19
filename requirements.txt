@@ -5,3 +5,5 @@ pypdf
 python-docx
 python-dotenv
 pytest
+pypdf
+python-docx
